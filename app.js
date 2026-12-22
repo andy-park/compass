@@ -37,15 +37,24 @@ document
   .querySelectorAll("input[name=stage]")
   .forEach((input) => input.addEventListener("change", updateRecommendation));
 updateRecommendation();
+function showCopyStatus(message) {
+  feedback.textContent = message;
+  if (matchMedia("(max-width: 850px)").matches) {
+    feedback.scrollIntoView({ block: "nearest" });
+  }
+}
+
 document.querySelector("#copy").addEventListener("click", async () => {
   const text = promptField.value;
+  feedback.textContent = "";
   try {
     await navigator.clipboard.writeText(text);
-    if (promptField.value === text) feedback.textContent = "Copied.";
   } catch {
     if (promptField.value !== text) return;
     promptField.focus();
     promptField.select();
-    feedback.textContent = "Select and copy the prompt manually.";
+    showCopyStatus("Select and copy the prompt manually.");
+    return;
   }
+  if (promptField.value === text) showCopyStatus("Copied.");
 });
