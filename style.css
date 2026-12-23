@@ -569,3 +569,19 @@ html[data-theme="dark"] .avatar {
 .workspace-guide p {
   margin: 4px 0;
 }
+
+.workspace-guide .workspace-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 4px;
+  padding: 8px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+.workspace-guide .workspace-cta:hover {
+  background: var(--surface);
+}
