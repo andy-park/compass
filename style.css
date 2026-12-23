@@ -547,3 +547,25 @@ html[data-theme="dark"] .avatar {
     padding: 8px 10px;
   }
 }
+
+.workspace-guide {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  border-top: 1px solid var(--line);
+  margin-top: 20px;
+  padding-top: 16px;
+  font-size: 13px;
+}
+.workspace-guide > svg {
+  width: 22px;
+  height: 22px;
+  color: var(--accent);
+  flex: none;
+}
+.workspace-guide h3 {
+  font-size: 15px;
+}
+.workspace-guide p {
+  margin: 4px 0;
+}
