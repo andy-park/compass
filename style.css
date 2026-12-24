@@ -570,23 +570,14 @@ html[data-theme="dark"] .workspace-guide {
   --blueprint-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%2370bfff' stroke-opacity='.15'%3E%3Ccircle cx='50' cy='50' r='35'/%3E%3Ccircle cx='50' cy='50' r='27' stroke-dasharray='2 4'/%3E%3Cpath d='M5 50H95M50 5V95M66 34L56 56 34 66 44 44Z'/%3E%3C/svg%3E");
   background-color: #18232f;
 }
-.workspace-guide > svg {
-  width: 28px;
-  height: 28px;
-  color: var(--accent);
-  flex: none;
-}
 .workspace-guide > div { min-width: 0; }
 .workspace-guide h3 {
-  font-size: clamp(22px, 3vw, 28px);
-  margin: 0 0 12px;
-  line-height: 1.25;
+  margin: 0 0 8px;
 }
 .workspace-guide p {
-  margin: 12px 0 0;
-  font-size: 13px;
-  line-height: 1.6;
-  color: var(--muted);
+  margin: 0 0 16px;
+  font-size: inherit;
+  line-height: inherit;
 }
 .workspace-guide .workspace-cta {
   display: inline-flex;
