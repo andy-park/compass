@@ -4,7 +4,7 @@
 
 ![Pixel-art compass against a blue mountain landscape](assets/images/compass-1280.webp)
 
-A personal product marketing portfolio and interactive starting point for founders and teams using AI to work through go-to-market decisions.
+A free, composable AI toolkit that makes marketing skills and frameworks more accessible.
 
 ## About this repository
 
