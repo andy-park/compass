@@ -580,19 +580,22 @@ html[data-theme="dark"] .workspace-guide {
   font-size: 16px;
   line-height: 1.65;
 }
-.workspace-guide .workspace-cta {
+.workspace-guide .workspace-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  border-color: var(--accent);
+  background: var(--bg);
+  color: var(--accent);
+}
+.workspace-download svg { flex: none; }
+.workspace-guide .workspace-download:hover { background: var(--surface); text-decoration: none; }
+.workspace-guide .workspace-setup {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 8px 14px;
-  border: 1px solid var(--accent);
-  border-radius: 8px;
-  background: var(--accent);
-  color: #fff;
-  font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: none;
 }
-html[data-theme="dark"] .workspace-guide .workspace-cta { color: #141619; }
-.workspace-guide .workspace-cta:hover { filter: brightness(.92); }
-.workspace-guide .workspace-cta:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.workspace-guide .workspace-setup:hover { text-decoration: underline; }
