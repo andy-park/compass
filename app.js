@@ -18,10 +18,10 @@ theme.onclick = () => {
   } catch {}
 };
 const stages = {
-  discover: ["Customer discovery", "Identify your target customer and validate the problem."],
-  validate: ["Demand validation", "Test demand and identify your strongest customer segment."],
-  launch: ["Launch readiness", "Assess availability, dependencies, messaging, and measurement."],
-  review: ["Performance review", "Diagnose performance before increasing spend."],
+  discover: ["Explore your idea", "Understand who needs your idea, what problem it solves, and whether it is worth pursuing."],
+  validate: ["Validate your product", "Identify your strongest customer segment and test whether there is real demand."],
+  launch: ["Prepare to launch", "Assess your launch readiness, positioning, and strategy for reaching customers."],
+  review: ["Find growth opportunities", "Understand what is driving or limiting growth and prioritize what to test next."],
 };
 const promptField = document.querySelector("#prompt");
 const feedback = document.querySelector("#status");
@@ -30,7 +30,7 @@ function updateRecommendation() {
   const [skill, description] = stages[stage];
   document.querySelector("#skill").textContent = skill;
   document.querySelector("#description").textContent = description;
-  promptField.value = `Act as my product marketing thinking partner. Help me with ${skill}. ${description} Use GTM Compass as a GTM reference. Read AGENTS.md, INDEX.md and skills/${stage}/SKILL.md from https://github.com/andy-park/gtm-compass. Confirm which files you accessed. If inaccessible, ask me to import them. Ask one question at a time, separate evidence from assumptions, and recommend three next actions with validation criteria.`;
+  promptField.value = `Act as my product marketing thinking partner. ${description}\n\nUse GTM Compass: https://github.com/andy-park/gtm-compass.\n\nRead AGENTS.md, INDEX.md, and skills/${stage}/SKILL.md. Follow the operating instructions and load supporting resources only as needed.\n\nConfirm which files you accessed. If access fails, tell me exactly which files to download and attach.\n\nAsk one question at a time when additional context is needed.`;
   feedback.textContent = "";
 }
 document
