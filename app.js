@@ -28,9 +28,15 @@ const feedback = document.querySelector("#status");
 function updateRecommendation() {
   const stage = document.querySelector("input[name=stage]:checked").value;
   const [skill, description] = stages[stage];
+  const tasks = {
+    discover: "Help me understand who needs my idea, what problem it solves, and whether it is worth pursuing.",
+    validate: "Help me identify my strongest customer segment and test whether there is real demand for my product.",
+    launch: "Help me assess my launch readiness, positioning, and strategy for reaching customers.",
+    review: "Help me understand what is driving or limiting growth and prioritize what to test next.",
+  };
   document.querySelector("#skill").textContent = skill;
   document.querySelector("#description").textContent = description;
-  promptField.value = `Act as my product marketing thinking partner. ${description}\n\nUse GTM Compass: https://github.com/andy-park/gtm-compass.\n\nRead AGENTS.md, INDEX.md, and skills/${stage}/SKILL.md. Follow the operating instructions and load supporting resources only as needed.\n\nConfirm which files you accessed. If access fails, tell me exactly which files to download and attach.\n\nAsk one question at a time when additional context is needed.`;
+  promptField.value = `Act as my product marketing thinking partner. ${tasks[stage]}\n\nUse GTM Compass: https://github.com/andy-park/gtm-compass.\n\nRead AGENTS.md, INDEX.md, and skills/${stage}/SKILL.md. Follow the operating instructions and load supporting resources only as needed.\n\nConfirm which files you accessed. If access fails, tell me exactly which files to download and attach.\n\nAsk one question at a time when additional context is needed.`;
   feedback.textContent = "";
 }
 document
